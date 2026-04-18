@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">BillSplitz 💸</string>
+
+    <string name="hint_member_name">Enter member name</string>
+    <string name="hint_amount_paid">Enter amount paid</string>
+
+    <string name="btn_pick_date">Pick Date</string>
+    <string name="btn_pick_time">Pick Time</string>
+    <string name="btn_add_expense">Add Expense</string>
+    <string name="btn_view_summary">View Summary</string>
+
+    <string name="expenses_list">Expenses List</string>
+    <string name="summary">Summary</string>
+    <string-array name="category_array">
+        <item>Select Category</item>
+        <item>Food</item>
+        <item>Transport</item>
+        <item>Utilities</item>
+        <item>Others</item>
+    </string-array>
+</resources>
+
